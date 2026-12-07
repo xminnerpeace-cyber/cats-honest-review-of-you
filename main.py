@@ -1,5 +1,4 @@
-# One Line Only: Your Cat's Honest Review of You
-line = "He calls himself my owner; I call him the can opener with a mortgage."
+line = "He renamed my dinner 'the 6 p.m. service' to feel in charge; it has run at 5:40 since the winter I trained him."
 import os
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
